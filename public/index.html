@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ClearLetter — Gemma 4 demo</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>ClearLetter</h1>
+    <p class="lead">Upload a photo or screenshot of a letter. Gemma 4 will summarize the most important things in clear, actionable cards.</p>
+
+    <form id="uploadForm">
+      <label class="filedrop" for="imageInput" id="filedrop">Drop or choose an image</label>
+      <input id="imageInput" name="image" type="file" accept="image/*" />
+      <div class="actions">
+        <button id="analyzeBtn" type="submit">Analyze with Gemma</button>
+      </div>
+    </form>
+
+    <section id="results" class="cards" aria-live="polite"></section>
+
+    <footer class="footer">
+      <small>Demo: uses Gemma 4 (replace OPENAI_API_KEY to enable live API calls)</small>
+    </footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

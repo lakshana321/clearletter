@@ -1,0 +1,23 @@
+:root{--bg:#f6f7fb;--card:#fff;--muted:#6b7280;--accent:#1f6feb}
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;line-height:1.4;background:var(--bg);color:#0f172a;margin:0;padding:24px}
+.container{max-width:760px;margin:0 auto}
+h1{margin:0 0 8px;font-size:28px}
+.lead{margin:0 0 18px;color:var(--muted)}
+#uploadForm{display:grid;gap:12px}
+.filedrop{display:block;padding:28px;border:2px dashed rgba(15,23,42,0.08);background:linear-gradient(180deg, rgba(255,255,255,0.6), rgba(255,255,255,0.3));border-radius:10px;text-align:center;color:var(--muted);cursor:pointer}
+.filedrop.dragover{border-color:var(--accent);box-shadow:0 6px 20px rgba(31,111,235,0.08)}
+input[type=file]{display:none}
+.actions{display:flex;gap:8px;justify-content:flex-end}
+button{background:var(--accent);color:#fff;border:0;padding:10px 16px;border-radius:8px;cursor:pointer}
+.cards{display:grid;grid-template-columns:1fr;gap:12px;margin-top:18px}
+.card{background:var(--card);padding:14px;border-radius:10px;box-shadow:0 6px 18px rgba(8,15,34,0.04)}
+.card h2{margin:0 0 8px;font-size:16px}
+.card-body{color:#041426}
+.card-foot{margin-top:10px;color:var(--muted);font-size:13px}
+.loading{padding:18px;background:#fff;border-radius:8px;text-align:center}
+.error{padding:12px;background:#ffe6e6;border-radius:8px;color:#7a1414}
+.resources{margin-top:12px}
+.resource{padding:8px;border-radius:8px;background:linear-gradient(180deg,#fbfdff,#ffffff);margin-bottom:8px}
+.footer{margin-top:26px;color:var(--muted)}
+@media(min-width:720px){.cards{grid-template-columns:repeat(2,1fr)}}
